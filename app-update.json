@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "release_notes": "AZAN TIME update 1.2.0. Automatic Azan audio routing to connected wired headsets and Bluetooth audio devices.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.0/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.0"
+  "version": "1.2.1",
+  "release_notes": "AZAN TIME update 1.2.1. Live app update download progress with percentage, downloaded size, speed and cancel control.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.1/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.1"
 }
