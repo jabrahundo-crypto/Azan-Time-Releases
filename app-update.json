@@ -1,6 +1,6 @@
 {
-  "version": "1.1.8",
-  "release_notes": "AZAN TIME update 1.1.8. Improved release delivery and app update reliability.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.1.8/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.1.8"
+  "version": "1.1.9",
+  "release_notes": "AZAN TIME update 1.1.9. Improved APK download reliability, APK validation and clearer update error messages.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.1.9/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.1.9"
 }
