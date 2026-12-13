@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "release_notes": "AZAN TIME update 1.2.3. Individual Azan on/off selection for each prayer with a visible Selected state.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.3/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.3"
+  "version": "1.2.4",
+  "release_notes": "AZAN TIME 1.2.4: choose Azan from 1 minute before to 4 minutes after prayer time; Dhuhr fixed at 1:00 PM Bangladesh time; 1–5 minute pre-Azan reminders; improved audio selection and prayer list.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.4/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.4"
 }
