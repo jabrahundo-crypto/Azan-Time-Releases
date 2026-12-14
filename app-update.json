@@ -1,6 +1,6 @@
 {
-  "version": "1.2.44",
-  "release_notes": "AZAN TIME 1.2.44: stabilizes the Azan audio picker; hides notifications for in-app audio preview/manual playback while preserving scheduled Auto Azan and app-update notifications; uses scalable vector artwork for the launcher icon.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.44/app-release.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.44"
+  "version": "1.2.45",
+  "release_notes": "AZAN TIME 1.2.45: adds a searchable Islamic Learning page with Salah guidance, Hanafi rak\x27ah guide, Arabic recitations with Bangla pronunciation and meaning, daily duas, Wudu, Ghusl, Durood, Zakat and Sadaqah; notes school-of-law differences for learning.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.45/app-release.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.45"
 }
