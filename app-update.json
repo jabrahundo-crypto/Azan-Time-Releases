@@ -1,6 +1,6 @@
 {
-  "version": "1.2.33",
-  "release_notes": "AZAN TIME 1.2.33: fixes the update APK package identity for in-place installation over the existing app; includes Auto Update ON/OFF, manual update checks, prayer schedules, individual Azan audio, reminders, and themes.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.33/app-release.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.33"
+  "version": "1.2.34",
+  "release_notes": "AZAN TIME 1.2.34: fixes the update APK package identity for in-place installation over the existing app; includes Auto Update ON/OFF, manual update checks, prayer schedules, individual Azan audio, reminders, and themes.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.34/app-release.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.34"
 }
