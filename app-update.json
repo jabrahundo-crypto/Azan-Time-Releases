@@ -1,6 +1,6 @@
 {
-  "version": "1.2.16",
-  "release_notes": "AZAN TIME 1.2.16: renamed Azan Audio page to Azan Center; six built-in Azan tracks with Play/Pause preview and Add Your Own Audio File; Manual Azan section for all five prayers using their assigned audio with Play/Pause/Stop and playback progress; Home Manual Azan prompt appears only from prayer time through the next five minutes and only when Auto Azan is disabled for that prayer; preserves Default Azan and individual audio assignments; Dhuhr fixed at 1:00 PM Bangladesh time; 1–5 minute pre-Azan reminders.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.16/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.16"
+  "version": "1.2.17",
+  "release_notes": "AZAN TIME 1.2.17: adds proper top safe-area spacing above the Home header so it starts below the phone status bar; all existing Home layout, Azan Center, manual Azan, audio assignments, and prayer-time features remain unchanged.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.17/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.17"
 }
