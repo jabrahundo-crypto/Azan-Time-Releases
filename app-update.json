@@ -1,6 +1,6 @@
 {
-  "version": "1.2.9",
-  "release_notes": "AZAN TIME 1.2.9: preview any built-in Azan without changing the selected prayer audio; use the separate Select button to assign an Azan; individual in-app Play/Pause controls; choose one Azan for all prayers or separate audio per prayer; choose Azan from 1 minute before to 4 minutes after prayer time; Dhuhr fixed at 1:00 PM Bangladesh time; 1–5 minute pre-Azan reminders; improved prayer list.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.9/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.9"
+  "version": "1.2.10",
+  "release_notes": "AZAN TIME 1.2.10: separate per-prayer Auto Azan switches; choose audio independently from automatic Azan; selected-audio Play/Pause/Stop controls; preview built-in Azan without changing the selection; use Select to assign audio; choose one Azan for all prayers or separate audio per prayer; choose Azan from 1 minute before to 4 minutes after prayer time; Dhuhr fixed at 1:00 PM Bangladesh time; 1–5 minute pre-Azan reminders; improved prayer list.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.10/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.10"
 }
