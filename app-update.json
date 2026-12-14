@@ -1,6 +1,6 @@
 {
-  "version": "1.2.17",
-  "release_notes": "AZAN TIME 1.2.17: adds proper top safe-area spacing above the Home header so it starts below the phone status bar; all existing Home layout, Azan Center, manual Azan, audio assignments, and prayer-time features remain unchanged.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.17/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.17"
+  "version": "1.2.18",
+  "release_notes": "AZAN TIME 1.2.18: applies consistent top safe-area spacing below the phone status bar on every main page—Home, Azan Center, and Settings—while preserving each page's existing layout and content.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.18/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.18"
 }
