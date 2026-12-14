@@ -1,6 +1,6 @@
 {
-  "version": "1.2.19",
-  "release_notes": "AZAN TIME 1.2.19: adapts the Android status bar to the app theme for clear date, time, network, Wi-Fi, and battery visibility—light icons on dark mode and dark icons on light mode. Keeps the status bar background matched to the active app theme.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.19/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.19"
+  "version": "1.2.20",
+  "release_notes": "AZAN TIME 1.2.20: fixes the reminder-minute selector so all five options stay on one line with equal sizing; adds the Designed & Developed by MD. SHOHAG AHMED credit to the Settings footer. Preserves adaptive status-bar contrast and consistent top safe spacing across all main pages.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.20/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.20"
 }
