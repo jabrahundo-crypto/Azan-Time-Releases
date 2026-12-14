@@ -1,6 +1,6 @@
 {
-  "version": "1.2.41",
-  "release_notes": "AZAN TIME 1.2.41: fixes live download progress by updating the WorkManager foreground notification throughout the download; shows percentage, downloaded size, transfer speed, and installation status.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.41/app-release.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.41"
+  "version": "1.2.42",
+  "release_notes": "AZAN TIME 1.2.42: fixes live download progress by updating the WorkManager foreground notification throughout the download; shows percentage, downloaded size, transfer speed, and installation status.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.42/app-release.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.42"
 }
