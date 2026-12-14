@@ -1,6 +1,6 @@
 {
-  "version": "1.2.18",
-  "release_notes": "AZAN TIME 1.2.18: applies consistent top safe-area spacing below the phone status bar on every main page—Home, Azan Center, and Settings—while preserving each page's existing layout and content.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.18/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.18"
+  "version": "1.2.19",
+  "release_notes": "AZAN TIME 1.2.19: adapts the Android status bar to the app theme for clear date, time, network, Wi-Fi, and battery visibility—light icons on dark mode and dark icons on light mode. Keeps the status bar background matched to the active app theme.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.19/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.19"
 }
