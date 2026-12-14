@@ -1,6 +1,6 @@
 {
-  "version": "1.2.21",
-  "release_notes": "AZAN TIME 1.2.21: enhances the Settings developer credit with a gold Designed & Developed by label and a larger bold emerald MD. SHOHAG AHMED name, adapting colors for dark and light themes. Preserves all existing features and layouts.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.21/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.21"
+  "version": "1.2.22",
+  "release_notes": "AZAN TIME 1.2.22: adds Light, Dark and System theme modes with compact horizontal selectors and a Home-screen theme toggle; improves Exact Alarm permission guidance and refreshes its status when returning from Android Settings; notification taps open the App Update section without checking until the user taps Check for updates; adds AZAN TIME branding to notifications. Preserves existing prayer, audio, reminder and developer-credit features.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.22/app-debug.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.22"
 }
