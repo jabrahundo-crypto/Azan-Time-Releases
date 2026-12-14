@@ -1,6 +1,6 @@
 {
-  "version": "1.2.24",
-  "release_notes": "AZAN TIME 1.2.24: adds automatic GitHub update checks and Android self-installation; keeps prayer schedules, individual Azan audio, reminders, and the Light, Dark and System themes.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.24/app-debug.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.24"
+  "version": "1.2.25",
+  "release_notes": "AZAN TIME 1.2.25: fixes the signed production APK package for in-place updates and adds clearer update-check feedback; keeps automatic GitHub update checks, prayer schedules, individual Azan audio, reminders, and themes.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.25/app-release.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.25"
 }
