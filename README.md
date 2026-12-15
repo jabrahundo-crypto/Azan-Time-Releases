@@ -6,7 +6,7 @@ The application source code is maintained separately in a private repository.
 
 ## Download
 
-Open the [latest release](https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/latest) and download `app-debug.apk`.
+Open the [latest release](https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/latest) and download the versioned APK, named `AZAN-TIME-vX.Y.Z.apk` (for example, `AZAN-TIME-v1.2.58.apk`).
 
 ## Automatic updates
 
