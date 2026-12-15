@@ -1,6 +1,6 @@
 {
-  "version": "1.2.56",
-  "release_notes": "AZAN TIME 1.2.56: features the scalable gold-and-green AZAN TIME vector launcher logo on a warm ivory background, plus the searchable Islamic Learning page with Salah guidance, Arabic recitations, Bangla pronunciation and meaning, daily duas, Wudu, Ghusl, Durood, Zakat and Sadaqah.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.56/AZAN-TIME-v1.2.56.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.56"
+  "version": "1.2.57",
+  "release_notes": "AZAN TIME 1.2.57: adds prayer-time notifications with a direct Play Azan action whenever automatic Azan is disabled, while selected prayers continue to play automatically when enabled. Includes the searchable Islamic Learning page and the refined launcher icon.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.57/AZAN-TIME-v1.2.57.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.57"
 }
