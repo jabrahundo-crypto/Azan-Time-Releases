@@ -1,6 +1,6 @@
 {
-  "version": "1.2.68",
-  "release_notes": "AZAN TIME 1.2.68: per-prayer custom times, Auto Azan status icons, refined Settings and in-app Firebase feedback.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.68/AZAN-TIME-v1.2.68.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.68"
+  "version": "1.2.69",
+  "release_notes": "AZAN TIME 1.2.69: refined Feedback flow opens your email app with a prefilled message; Firestore removed from Feedback; existing prayer-time and Settings improvements.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.69/AZAN-TIME-v1.2.69.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.69"
 }
