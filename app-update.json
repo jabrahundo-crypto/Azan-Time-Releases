@@ -1,6 +1,6 @@
 {
-  "version": "1.2.67",
-  "release_notes": "AZAN TIME 1.2.67: compact single-expand prayer cards, Default Azan moved to Settings, and a cleaner Home screen.",
-  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.67/AZAN-TIME-v1.2.67.apk",
-  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.67"
+  "version": "1.2.68",
+  "release_notes": "AZAN TIME 1.2.68: per-prayer custom times, Auto Azan status icons, refined Settings and in-app Firebase feedback.",
+  "download_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/download/v1.2.68/AZAN-TIME-v1.2.68.apk",
+  "release_url": "https://github.com/jabrahundo-crypto/Azan-Time-Releases/releases/tag/v1.2.68"
 }
